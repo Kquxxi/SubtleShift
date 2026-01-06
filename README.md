@@ -85,23 +85,3 @@ python media_engine.py --input media_in --output media_out --enable_ai --realesr
 ```bash
 python media_engine.py --input media_in --output media_out --ffmpeg C:\\ffmpeg\\bin\\ffmpeg.exe --ffprobe C:\\ffmpeg\\bin\\ffprobe.exe
 ```
-
-## Przygotowanie do GitHub
-1. Zainicjuj repozytorium lokalnie:
-```bash
-git init
-git branch -M main
-```
-2. Dodaj pliki (bez mediów – ignorowane przez `.gitignore`):
-```bash
-git add media_engine.py requirements.txt .gitignore README.md
-git commit -m "Initial commit: SubtleShift media engine"
-```
-3. Podepnij zdalne repo i wypchnij:
-```bash
-git remote add origin https://github.com/Kquxxi/SubtleShift.git
-git push -u origin main
-```
-
-## Uwaga
-- Katalogi `media_in/` i `media_out/` oraz pliki multimedialne są ignorowane przez `.gitignore`. Trzymaj dane testowe lokalnie lub w release assets (opcjonalnie).
